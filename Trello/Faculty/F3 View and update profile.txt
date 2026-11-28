@@ -1,0 +1,3 @@
+As a Faculty,
+I want to view and update my profile and change my password,
+So that my faculty contact details and account security stay current.

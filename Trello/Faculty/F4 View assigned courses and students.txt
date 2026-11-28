@@ -1,0 +1,3 @@
+As a Faculty,
+I want to view my assigned courses and the list of enrolled students,
+So that I can organize my classes and know who is attending.

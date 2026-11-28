@@ -1,0 +1,3 @@
+As an Admin,
+I want to publish university-wide announcements,
+So that all students, faculty, and staff receive timely official updates.

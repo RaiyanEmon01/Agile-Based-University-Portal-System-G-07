@@ -1,0 +1,3 @@
+As a Faculty,
+I want to share course-related information, syllabi, and notices with students,
+So that students have direct access to study resources and class updates.

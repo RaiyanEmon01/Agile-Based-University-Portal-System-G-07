@@ -1,0 +1,3 @@
+As a Department Head,
+I want to view university announcements and departmental notices,
+So that I stay aligned with university policies and departmental schedules.

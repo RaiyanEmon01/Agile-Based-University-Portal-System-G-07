@@ -1,0 +1,3 @@
+As a Department Head,
+I want to oversee student academic records and attendance summaries,
+So that I can identify at-risk students and track overall departmental performance.

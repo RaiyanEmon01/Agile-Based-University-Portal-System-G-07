@@ -1,0 +1,3 @@
+As a Faculty,
+I want to record and update daily student attendance digitally,
+So that I can maintain accurate attendance records without manual sheets.

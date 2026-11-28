@@ -1,0 +1,3 @@
+As a Faculty,
+I want to upload and update examination marks for my students,
+So that student results are calculated accurately and published on time.

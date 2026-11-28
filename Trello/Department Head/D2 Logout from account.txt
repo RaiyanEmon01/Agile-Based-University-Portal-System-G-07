@@ -1,0 +1,3 @@
+As a Department Head,
+I want to log out of my account,
+So that sensitive departmental records remain secure.

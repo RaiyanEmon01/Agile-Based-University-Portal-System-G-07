@@ -1,0 +1,3 @@
+As an Admin,
+I want to view and maintain system-wide academic records,
+So that data consistency and integrity are preserved across departments.

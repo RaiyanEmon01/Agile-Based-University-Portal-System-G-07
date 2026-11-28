@@ -1,0 +1,3 @@
+As a Department Head,
+I want to review departmental course information and syllabi,
+So that I can ensure courses align with the department's academic standards.

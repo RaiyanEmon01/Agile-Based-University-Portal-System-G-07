@@ -1,0 +1,3 @@
+As a Student,
+I want to check my attendance status for each enrolled course,
+So that I can keep track of my class presence and meet university requirements.

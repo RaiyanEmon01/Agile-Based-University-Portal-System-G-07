@@ -1,0 +1,3 @@
+As a Student,
+I want to access my examination marks and semester results,
+So that I can evaluate my academic performance on time.

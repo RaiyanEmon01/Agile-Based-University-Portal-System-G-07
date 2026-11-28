@@ -1,0 +1,3 @@
+As an Admin,
+I want to log out of my account,
+So that system data stays secure when I am not using the portal.

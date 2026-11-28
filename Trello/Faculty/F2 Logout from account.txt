@@ -1,0 +1,3 @@
+As a Faculty,
+I want to log out of my account,
+So that student grades and records stay protected when I leave my desk.

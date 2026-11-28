@@ -1,0 +1,3 @@
+As an Admin,
+I want to maintain master course records and assign courses to faculty,
+So that semester course offerings stay organized and up to date.

@@ -1,0 +1,3 @@
+As a Department Head,
+I want to monitor faculty academic activities,
+So that I can ensure classes and assessments are conducted on schedule.

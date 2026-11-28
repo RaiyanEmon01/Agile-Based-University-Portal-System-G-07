@@ -1,0 +1,3 @@
+As a Student,
+I want to enroll in available courses for the upcoming semester,
+So that I can register for my required classes online without paperwork.

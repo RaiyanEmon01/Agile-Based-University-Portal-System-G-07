@@ -1,0 +1,3 @@
+As a Student,
+I want to log out of my account,
+So that my academic profile remains secure on shared computers.

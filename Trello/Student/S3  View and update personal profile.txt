@@ -1,0 +1,3 @@
+As a Student,
+I want to view and update my personal profile information,
+So that my contact details and personal records remain accurate.

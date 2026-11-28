@@ -1,0 +1,3 @@
+As a Student,
+I want to view university announcements and course-related information,
+So that I stay informed about academic deadlines, events, and class materials.

@@ -1,0 +1,3 @@
+As a Department Head,
+I want to manage my personal profile and account password,
+So that my official details and security credentials stay updated.
